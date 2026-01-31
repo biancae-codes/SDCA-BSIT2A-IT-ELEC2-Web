@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <title>IT-ELEC2</title>
+ </head>
+ <body>
+  <h1>Hello BSIT2</h1>
+  <hr/>
+  <img src="https://m.media-amazon.com/images/I/61JOgQsQPEL._AC_SL1000_.jpg" width="200"/>
+  <br/>
+  <a href="https://google.com" target="_blank">Go to Google</a>
+  <br/>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/wjMFqrDBzIU?si=DkqSWY8dWP7QpM6r" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <br/>
+  <a href="https://www.youtube.com/@yooniefaire_26" target=youtube>My youtube Channel</a>
+  <blockquote cite="https://www.reddit.com/r/hamiltonmusical/comments/sqhnu4/what_is_your_favourite_quote_from_hamilton/">
+  Look around, look around at how lucky we are to be alive right now.
+</blockquote>
+<details>
+  <summary>Hamilton Summary</summary>
+  <p>Hamilton is a sung-through musical by Lin-Manuel Miranda that chronicles the life of American Founding Father Alexander Hamilton, using hip-hop and R&B to portray his journey from a Caribbean orphan to George Washington's right-hand man, the first Treasury Secretary, and his eventual death in a 1804 duel with Aaron Burr</p>
+</details>
+ </body>
+</html>
